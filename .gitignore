@@ -7,4 +7,5 @@ venv/
 *.egg-info/
 .DS_Store
 
+# Scraped page cache — not source, contains third-party site keys
 cache/
